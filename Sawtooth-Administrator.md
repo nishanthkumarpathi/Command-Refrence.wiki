@@ -74,7 +74,11 @@ Dynamic Peering
 
 ### Configure logging
 
+Look at /etc/sawtooth/log_config.toml
+
 ### Configure REST API
+
+
 
 ### Configure layer 3 network ports/firewall
 
