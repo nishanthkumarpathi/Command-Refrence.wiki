@@ -4,25 +4,71 @@
 
 ### Install Sawtooth packages
 
+`sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 8AA7AF1F1091A5FD`
+
+`sudo add-apt-repository 'deb [arch=amd64] http://repo.sawtooth.me/ubuntu/bumper/stable xenial universe'`
+
+`sudo apt-get update`
+
+`sudo apt-get install -y sawtooth`
+
+`dpkg -l '*sawtooth*'`
+
 ### Start component services
+
+
 
 ### Generate keys
 
+Generate your user key for Sawtooth
+
+User Specific keys
+
+`sawtooth keygen`
+
+Generate the Root Key for the Validator
+
+`sudo sawadm keygen`
+
 ### Register validator
+
+`sudo sawtooth-validator`
 
 ### Configure peering
 
+
+
 ### Verify install and fix if necessary
+
+`dpkg -l '*sawtooth*'`
 
 ### Connect transaction processor to validator
 
+`setting-tp --connect tcp://localhost:4004`
+
 ### Create genesis block
 
+By default (if no options are specified), the sawset genesis command uses the key of the current user (you).
+
+`sawset genesis`
+
+`sudo sawadm genesis config-genesis.batch`
+
 ### Verify system meets hardware requirements
+
+
 
 ## Configuration – 25%
 
 ### Configure validator peering and network
+
+Static Peering
+
+`sudo sawtooth-validator --peering static --peers tcp://127.0.0.1:4004`
+
+Dynamic Peering
+
+`sudo sawtooth-validator --peering dynamic --peers tcp://127.0.0.1:4004`
 
 ### Configure consensus
 
