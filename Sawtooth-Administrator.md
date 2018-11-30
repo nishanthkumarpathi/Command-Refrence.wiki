@@ -4,15 +4,22 @@
 
 ### Install Sawtooth packages
 
-`sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 8AA7AF1F1091A5FD`
+* Add the Repository Key
 
-`sudo add-apt-repository 'deb [arch=amd64] http://repo.sawtooth.me/ubuntu/bumper/stable xenial universe'`
+  `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 8AA7AF1F1091A5FD`
 
-`sudo apt-get update`
+* Add the Repository to APT List
 
-`sudo apt-get install -y sawtooth`
+  `sudo add-apt-repository 'deb [arch=amd64] http://repo.sawtooth.me/ubuntu/bumper/stable xenial universe'`
 
-`dpkg -l '*sawtooth*'`
+* Update the Repository Cache
+
+  `sudo apt-get update`
+
+* Install Sawtooth
+
+  `sudo apt-get install -y sawtooth`
+
 
 ### Start component services
 
